@@ -6,84 +6,84 @@
       "status": "ONLINE",
       "lib_name": "libAyanokijiv1.so",
       "download_url": "https://ayanokoji.x10.mx/Farlight/libAyanokijiv1.so",
-      "game_activity": "com.garena.game.codm"
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
       "name": "Ayanokoji v2",
       "status": "ONLINE",
       "lib_name": "libAyanokojiV2.so",
       "download_url": "https://ayanokoji.x10.mx/Farlight/libAyanokojiV2.so",
-      "game_activity": "com.garena.game.codm"
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
       "name": "Ayanokoji v3",
       "status": "ONLINE",
       "lib_name": "libKiritov3_rebrand-2.so",
       "download_url": "https://ayanokoji.x10.mx/Farlight/libKiritov3_rebrand-2.so",
-      "game_activity": "com.garena.game.codm"
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
       "name": "Ayanokoji V4",
       "status": "ONLINE",
       "lib_name": "libAyanokojiiiv44444444444.so",
       "download_url": "https://ayanokoji.x10.mx/Farlight/libAyanokojiiiv44444444444.so",
-      "game_activity": "com.garena.game.codm"
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
       "name": "Ayanokoji v5",
       "status": "ONLINE",
       "lib_name": "libAyanokoji55.so",
       "download_url": "https://ayanokoji.x10.mx/Farlight/libAyanokoji55.so",
-      "game_activity": "com.garena.game.codm"
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
       "name": "Ayanokoji v6",
       "status": "ONLINE",
       "lib_name": "libhoskev16_rebrand-4.so",
       "download_url": "https://ayanokoji.x10.mx/Farlight/libhoskev16_rebrand-4.so",
-      "game_activity": "com.garena.game.codm"
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
       "name": "Humphre Premium",
       "status": "ONLINE",
       "lib_name": "libhumphreypremiummmmmmmmmmmmmmmmm.so",
       "download_url": "https://ayanokoji.x10.mx/Farlight/libhumphreypremiummmmmmmmmmmmmmmmm.so",
-      "game_activity": "com.garena.game.codm"
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
       "name": "ARES REBRAND",
       "status": "ONLINE",
       "lib_name": "libPARES_ni_ARESSSS.so",
       "download_url": "https://ayanokoji.x10.mx/Farlight/libPARES_ni_ARESSSS.so",
-      "game_activity": "com.garena.game.codm"
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
       "name": "Jx-codmgr",
       "status": "ONLINE",
       "lib_name": "libJxcodmgrrrrrrrrrrr.so",
       "download_url": "https://ayanokoji.x10.mx/Farlight/libJxcodmgrrrrrrrrrrr.so",
-      "game_activity": "com.garena.game.codm"
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
       "name": "Vhexe",
       "status": "ONLINE",
       "lib_name": "libVHEnnnCR.so",
       "download_url": "https://ayanokoji.x10.mx/Farlight/libVHEnnnCR.so",
-      "game_activity": "com.garena.game.codm"
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
       "name": "Nocturne",
       "status": "ONLINE",
       "lib_name": "libgspace1__10_.so",
       "download_url": "https://ayanokoji.x10.mx/Farlight/libgspace1__10_.so",
-      "game_activity": "com.garena.game.codm"
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
       "name": "Winter",
       "status": "ONLINE",
       "lib_name": "libWinterrrrrrrrr.so",
       "download_url": "https://ayanokoji.x10.mx/Farlight/libWinterrrrrrrrr.so",
-      "game_activity": "com.garena.game.codm"
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     }
   ]
 }
