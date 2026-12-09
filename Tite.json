@@ -1,0 +1,31 @@
+{
+  "menu_title": "MY PLAYLIST",
+  "systems": [
+    {"name": "Hingalo - Jan Roberts ft. Shirebounds", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Hingalo.mp3"},
+    {"name": "Sagip (Hanggang Dulo) - Jan Roberts", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Sagip.mp3"},
+    {"name": "Hirap Kalimutan - Jan Roberts", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Hirap%20Kalimutan.mp3"},
+    {"name": "Kung Masusunod - Jan Roberts ft. Johnoy Danao", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Kung%20Masusunod.mp3"},
+    {"name": "Tanaw - Jan Roberts", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Tanaw.mp3"},
+    {"name": "Patlang - Jan Roberts", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Patlang.mp3"},
+    {"name": "U-Belt - Jan Roberts", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/U-Belt.mp3"},
+    {"name": "Escolta - Jan Roberts", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Escolta.mp3"},
+    {"name": "Binibini - Jan Roberts", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Binibini.mp3"},
+    {"name": "Noche Buena - Jan Roberts", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Noche%20Buena.mp3"},
+    {"name": "Kung Ayaw - Jan Roberts", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Kung%20Ayaw.mp3"},
+    {"name": "Kabilang Dako - Jan Roberts", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Kabilang%20Dako.mp3"},
+    {"name": "Ako ang Bagyo", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/ako%20ang%20bagyo.mp3"},
+    {"name": "Pagsamo - Arthur Nery", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Pagsamo.mp3"},
+    {"name": "Multo - Cup of Joe", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Multo.mp3"},
+    {"name": "Ikaw at Ako - Johnoy Danao", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Ikaw%20at%20Ako.mp3"},
+    {"name": "Champagne Supernova - Oasis", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Champagne%20Supernova.mp3"},
+    {"name": "GROUNDZERO (Feat. Primera X ODP X Tyler) - TMA", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/TMA.mp3"},
+    {"name": "SABI & MIA BOYKA - Базовый минимум Bare Minimum", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Базовый%20минимум%20Bare%20Minimum.mp3"},
+    {"name": "The Lumineers - Ho Hey", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Ho%20Hey.mp3"},
+    {"name": "Merry Christmas, i miss you - Alex Critchton", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Merry%20Christmas.mp3"},
+    {"name": "Lay All Your Love On Me - ABBA", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Lay.mp3"},
+    {"name": "Super Trouper - ABBA", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Super.mp3"},
+    {"name": "Closer - GEHLEE", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Closer.mp3"},
+    {"name": "Rechazame - Prince Royce", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Rechazame.mp3"},
+    {"name": "Terranova - Janina", "download_url": "https://roxyxyz.x10.mx/Mosec/Music/Terranova.mp3"}
+  ]
+}
